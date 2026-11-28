@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.6 (202611280403)</title>
+      <pubDate>Sat, 28 Nov 2026 04:07:10 +0000</pubDate>
+      <sparkle:version>202611280403</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- AI agents show their own face, without a grey circle around it.
+- Settings start with you and your workspace, with the SRG+ Account and Workspace pages.
+- A sign-in's stand-in picture is no longer shown as a person's photo.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="Z+TbOxVzQR18BPTSdUSDh/RCB48v+dPgoz8lcfGhoxDQi056NP4z/7pEePrytn18TUHw8XJqEW5db3tEjBJvAg==" length="13713030" />
+    </item>
+    <item>
       <title>1.0.5 (202611211025)</title>
       <pubDate>Sat, 21 Nov 2026 10:28:06 +0000</pubDate>
       <sparkle:version>202611211025</sparkle:version>
