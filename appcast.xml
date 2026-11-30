@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.7 (202611300959)</title>
+      <pubDate>Mon, 30 Nov 2026 10:03:14 +0000</pubDate>
+      <sparkle:version>202611300959</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Switch workspaces from the top of the sidebar.** The open workspace shows there with its picture; click it for every workspace you are in, with a checkmark on the open one.
+- **Settings…** at the end of that menu opens Settings.
+- A space moved to another workspace keeps its key and its links.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="+tSkJebQ4uU7Em5wU258mBH2lpO92Up9cjqNDRcFgkzw5bVNO0kFdHVP7mHDZNqyl8B2j9ubQ3lvLMvfeOgzAQ==" length="13760431" />
+    </item>
+    <item>
       <title>1.0.6 (202611280403)</title>
       <pubDate>Sat, 28 Nov 2026 04:07:10 +0000</pubDate>
       <sparkle:version>202611280403</sparkle:version>
