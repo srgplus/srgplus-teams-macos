@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.8 (202612030643)</title>
+      <pubDate>Thu, 03 Dec 2026 06:49:34 +0000</pubDate>
+      <sparkle:version>202612030643</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- One SRG+ sign-in: if another SRG+ app on this Mac is already signed in, the sign-in screen offers "Continue as ..." with Touch ID.
+- The email or phone field and its button stay in view on every window size.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="LMRFf9RwFC6kUB617rSMuB0IgvXkJ9ZM1LJabe80Wdxhzs3epQJGa+8rxaARaRo22KgtXzMCDArT1Qz1lV3RBQ==" length="13754570" />
+    </item>
+    <item>
       <title>1.0.7 (202611300959)</title>
       <pubDate>Mon, 30 Nov 2026 10:03:14 +0000</pubDate>
       <sparkle:version>202611300959</sparkle:version>
