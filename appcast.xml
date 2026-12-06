@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.9 (202612062005)</title>
+      <pubDate>Sun, 06 Dec 2026 20:10:22 +0000</pubDate>
+      <sparkle:version>202612062005</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A record's notes now show as formatted text: headings, bold, lists, check boxes, tables, quotes, code and links, instead of raw Markdown marks.
+- Click the notes to edit them as written; press Esc or click elsewhere to see them formatted again.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="FZePOYUYmfC9FSqBFU4YPzjQIIs5piDlptHPMK/XrAth79JNIo4YnL9BdiIlG28f9h3Um9oPfaNKmilm8D6HDA==" length="15213268" />
+    </item>
+    <item>
       <title>1.0.8 (202612030643)</title>
       <pubDate>Thu, 03 Dec 2026 06:49:34 +0000</pubDate>
       <sparkle:version>202612030643</sparkle:version>
