@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.1 (202612081001)</title>
+      <pubDate>Tue, 08 Dec 2026 10:06:40 +0000</pubDate>
+      <sparkle:version>202612081001</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Links to SRG+ apps (Teams, CRM, Docs, Connect, SRG+) now open in the app when it is installed, instead of the browser.
+- A link to SRG+ Teams from Mail, Messages, Safari or SRG+ opens SRG+ Teams.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="KpjnuiqI04H+c5XnlbEKRzjC95ww1B6Yu+URNNzqfr8qXdvcU9DZAYVZBbtkMiCvVIYGbaN270fog28DtsQ/DA==" length="15241144" />
+    </item>
+    <item>
       <title>1.0.9 (202612062005)</title>
       <pubDate>Sun, 06 Dec 2026 20:10:22 +0000</pubDate>
       <sparkle:version>202612062005</sparkle:version>
