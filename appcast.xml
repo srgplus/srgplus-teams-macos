@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.3 (202612091021)</title>
+      <pubDate>Wed, 09 Dec 2026 10:25:36 +0000</pubDate>
+      <sparkle:version>202612091021</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Spaces in groups: sort your spaces into named groups such as Clients Active and Clients Stopped. Owner and Admins: + › New Group, or a space's menu › Move to Group. Click a group's name to fold it.
+- A link to a task opens it inside its space.
+- A space name that cannot be changed now says why.
+- Wide tables in notes scroll sideways, and long notes fold with Show More.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="hE12rphE5uTo4E3OPnARhcEIrIglrzcdlCU12b/weVDeARTRGwoitc/JBDwV3pMNsNKMKRDVNF94XLU3TATNAA==" length="15702511" />
+    </item>
+    <item>
       <title>1.1.2 (202612081921)</title>
       <pubDate>Tue, 08 Dec 2026 19:25:39 +0000</pubDate>
       <sparkle:version>202612081921</sparkle:version>
