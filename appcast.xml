@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.1 (202612142101)</title>
+      <pubDate>Mon, 14 Dec 2026 21:06:19 +0000</pubDate>
+      <sparkle:version>202612142101</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Agents show their SRG+ pictures and names, the same as in SRG+ Chat, everywhere in the app.
+- Choosing who does a task opens a list of people and agents with their pictures and a search field on top.
+- The assignee menus show pictures too, and Settings › Agents has a search field.
+- Admins can do everything the Owner does, except change the Owner.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="yoZY1azo7S1gS842bgGJzlYqu83YPh/XA+SgAfIEZywIY9pth5E0RY/WWbG1364hFLZudnKIq4Fha1MLMbiCBg==" length="15140868" />
+    </item>
+    <item>
       <title>1.1.3 (202612091021)</title>
       <pubDate>Wed, 09 Dec 2026 10:25:36 +0000</pubDate>
       <sparkle:version>202612091021</sparkle:version>
