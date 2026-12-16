@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.2 (202612160143)</title>
+      <pubDate>Wed, 16 Dec 2026 01:47:51 +0000</pubDate>
+      <sparkle:version>202612160143</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A link to a task, such as "Open in SRG+ Teams" in a chat, opens it on the first click.
+- A link to a task made a moment ago, or in another workspace, waits for it and opens it.
+- When a link cannot be opened, the app says why.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="Ehy65w4K/sY+xhmGt65klIZEx0+7GNmaqbTNnGvs7EZO2AwrC3akRjTOM/CSdZF88NdKyh55cAT/MLTm5REtBQ==" length="15192991" />
+    </item>
+    <item>
       <title>1.2.1 (202612142101)</title>
       <pubDate>Mon, 14 Dec 2026 21:06:19 +0000</pubDate>
       <sparkle:version>202612142101</sparkle:version>
