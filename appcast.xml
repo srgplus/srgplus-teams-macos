@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.4 (202612221817)</title>
+      <pubDate>Tue, 22 Dec 2026 18:22:14 +0000</pubDate>
+      <sparkle:version>202612221817</sparkle:version>
+      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Chat in Integrations:** link an SRG+ chat to a task. **Create** starts a topic named after the task in the space's group; **Add Link** picks a group, a topic, or a chat with a person or an agent. A tap opens it in SRG+.
+- **Chat Group** in a space's Info: the group where Create starts its topics.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="2IvG8Lp6CD6G3mMqyRHInB/0MDxpoSwq+2jabrDVLVgabaEsHNQXS9DW5Ohuu87eG/DKT0WhzuSfKet/TdWGDg==" length="16383879" />
+    </item>
+    <item>
       <title>1.2.3 (202612170222)</title>
       <pubDate>Thu, 17 Dec 2026 02:26:09 +0000</pubDate>
       <sparkle:version>202612170222</sparkle:version>
