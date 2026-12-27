@@ -6,6 +6,22 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.5 (202612271708)</title>
+      <pubDate>Sun, 27 Dec 2026 17:12:51 +0000</pubDate>
+      <sparkle:version>202612271708</sparkle:version>
+      <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Production**: the final products of all your spaces in one place, with the agents who make each of them
+- See who works right now, on what and for how long
+- **On Hold**: a new status for work that is paused
+- Tag an agent in Activity and it answers there
+- Pick the model together with the agent
+- Tap a date, credits, a template or a face in a list to change it on the spot
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="+9bHsPRk3ZQOnlPFkzhtoNmQO37Br7SIP5fZXootXxm2aj+Cg4pWki7MWquMtMzAzgJM2gwNLMs0V+5vU+dWDA==" length="17953883" />
+    </item>
+    <item>
       <title>1.2.4 (202612221817)</title>
       <pubDate>Tue, 22 Dec 2026 18:22:14 +0000</pubDate>
       <sparkle:version>202612221817</sparkle:version>
