@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.9 (202612281617)</title>
+      <pubDate>Mon, 28 Dec 2026 16:23:02 +0000</pubDate>
+      <sparkle:version>202612281617</sparkle:version>
+      <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Production** has stages: Active, Paused, and Inactive 7+ Days for work nothing has happened in for a week
+- Pick two groupings at once, Group By and Then By: Stage, Space, Status or Agent, in a list and in columns
+- A product says for how many days nothing has happened in it
+- A list opened in the ⋯ menu stays open while agents work
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="/S+vH5GPcJRnIt3kjAYM/smqWXdCA1Jx7hkUjk5+j+SntLjZTWSqzlbdNvEDUVswCKD4iO92asGbZ6xvoK7NDg==" length="18183533" />
+    </item>
+    <item>
       <title>1.2.8 (202612280728)</title>
       <pubDate>Mon, 28 Dec 2026 07:34:14 +0000</pubDate>
       <sparkle:version>202612280728</sparkle:version>
