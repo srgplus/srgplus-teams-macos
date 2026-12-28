@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.7 (202612280545)</title>
+      <pubDate>Mon, 28 Dec 2026 05:51:33 +0000</pubDate>
+      <sparkle:version>202612280545</sparkle:version>
+      <sparkle:shortVersionString>1.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A status you pick in an open card is saved at once, for the record and its sub-tasks
+- Closing a card with something not saved asks: Save Changes or Discard Changes
+- 1,000 credits and more stay as typed
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="BVcAqCK6Y69HOo7iTuFdOSci2fKhe0hZHY7Cit0cF9xDOgEAsQLhgLwMkytmom2bUTBWAXJ8FmY+AetwSAK/BA==" length="18046660" />
+    </item>
+    <item>
       <title>1.2.6 (202612271929)</title>
       <pubDate>Sun, 27 Dec 2026 19:34:04 +0000</pubDate>
       <sparkle:version>202612271929</sparkle:version>
