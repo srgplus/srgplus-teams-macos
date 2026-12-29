@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.12 (202612292319)</title>
+      <pubDate>Tue, 29 Dec 2026 23:25:08 +0000</pubDate>
+      <sparkle:version>202612292319</sparkle:version>
+      <sparkle:shortVersionString>1.2.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Small improvements in the Details of a record
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="MBut7v6Zwqpty2mLVMAgTzKLhoLIy6D+yEdS8MYQFTOals8ElHy2VzUerhp/BHf57/rwdXNZJe8Llt8cv3cbBA==" length="18442436" />
+    </item>
+    <item>
       <title>1.2.11 (202612291818)</title>
       <pubDate>Tue, 29 Dec 2026 18:23:31 +0000</pubDate>
       <sparkle:version>202612291818</sparkle:version>
