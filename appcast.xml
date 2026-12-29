@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.10 (202612290300)</title>
+      <pubDate>Tue, 29 Dec 2026 03:06:55 +0000</pubDate>
+      <sparkle:version>202612290300</sparkle:version>
+      <sparkle:shortVersionString>1.2.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A saved record can become a Project: open it, Type, Project. It keeps its number, and its sub-tasks become Tasks inside the project.
+- An empty project can go back to being a Task, Final Product or Session the same way.
+- Pick the type right in the line that + opens.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="hVWhsBehqw1RGQUVLBiPBhUwBMxvLOH++AZLnR+L2OANY1kMnBsjVH0DpVn5O4c8rdqyjutT0DA0l4ZNFVMEAA==" length="18191223" />
+    </item>
+    <item>
       <title>1.2.9 (202612281617)</title>
       <pubDate>Mon, 28 Dec 2026 16:23:02 +0000</pubDate>
       <sparkle:version>202612281617</sparkle:version>
