@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.14 (202612300900)</title>
+      <pubDate>Wed, 30 Dec 2026 09:07:32 +0000</pubDate>
+      <sparkle:version>202612300900</sparkle:version>
+      <sparkle:shortVersionString>1.2.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Small improvements.
+- For the Owner and Admins of Serge Creator Studios and SRG+: the markup of a final product is now counted from Infrastructure. Add AI Credits starts at ×2.5 and goes by halves.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="lFHbkyZ5+Ykh5ADJEpgJrL8eqqoVGXIroxfF5M/HCUuWneSvO6AiqmzjQYChfi4qdtqS2/8wCvKw/4zHaWn7Cg==" length="18755463" />
+    </item>
+    <item>
       <title>1.2.13 (202612300335)</title>
       <pubDate>Wed, 30 Dec 2026 03:46:23 +0000</pubDate>
       <sparkle:version>202612300335</sparkle:version>
