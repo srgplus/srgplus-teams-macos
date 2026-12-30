@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Teams for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.15 (202612301018)</title>
+      <pubDate>Wed, 30 Dec 2026 10:37:52 +0000</pubDate>
+      <sparkle:version>202612301018</sparkle:version>
+      <sparkle:shortVersionString>1.2.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A linked room of SRG+ Chat can show in the Activity of a record: its messages stand among the comments, with the room's name. A room you link now shows at once.
+- For a room linked before: open the room's page in the record and turn on Show Messages in Activity. Only people in the room can turn it on.
+- Everyone who opens the record reads the room. To answer, open the room in SRG+.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-teams-macos/releases/latest/download/SRG-Plus-Teams.dmg" type="application/octet-stream" sparkle:edSignature="CSqgSKdxcSlYv0JCFS+Wz7biAjw33CNfGpKJxJOpweXW8cfvElqcu+2Q/hoInsJjYpvxaXqqZA+OdxVz048PDw==" length="18795309" />
+    </item>
+    <item>
       <title>1.2.14 (202612300900)</title>
       <pubDate>Wed, 30 Dec 2026 09:07:32 +0000</pubDate>
       <sparkle:version>202612300900</sparkle:version>
